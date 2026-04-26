@@ -3,7 +3,7 @@
 ## Clone repo này
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Jye-a-dev/template_nest_server.git
 ```
 
 Template khởi tạo cho backend API theo hướng module rõ ràng, dùng:
